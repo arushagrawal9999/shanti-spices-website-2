@@ -1,0 +1,19 @@
+SHANTI SPICES WEBSITE — PREVIEW INSTRUCTIONS
+
+IMPORTANT: Do not open index.html from the ChatGPT file preview, because that preview may display the HTML source as plain text.
+
+1. Download the complete ZIP package.
+2. In Windows File Explorer, right-click the ZIP and choose Extract All.
+3. Open the extracted folder.
+4. Confirm that these files and folders are together:
+   - index.html
+   - styles.css
+   - script.js
+   - assets\
+5. Right-click index.html and choose Open with > Google Chrome (or Microsoft Edge).
+
+Do not move index.html away from styles.css, script.js, or the assets folder. They work together.
+
+For the complete animated experience, keep an internet connection available so Google Fonts and GSAP/ScrollTrigger can load.
+
+The website is a static HTML/CSS/JavaScript site. It does not require an application installation to preview.
